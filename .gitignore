@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# Operating System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Build outputs
+dist/
+build/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Database files (local development)
+*.sqlite
+*.sqlite3
+*.db
+
+# Docker volumes (if using named volumes locally)
+postgres-data/
+pgdata/
+
+# Optional: Lock files (uncomment if using yarn)
+# yarn.lock
+
+# Optional: Cache directories
+.npm/
+.eslintcache
+.cache/
+
+# Optional: Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
